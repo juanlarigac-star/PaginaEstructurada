@@ -1,0 +1,401 @@
+html{
+    font-size: 62.5%;
+    box-sizing: border-box;
+}
+
+
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+
+/* .titulo::before {
+    content: "Esto va antes del titulo";
+    display: block;
+    font-size: 1.5rem;
+    color: var(--primario);
+} */
+/* La mescla de estilos se hace con el simbolo de coma, es decir, se pueden escribir varios selectores y luego las propiedades que se aplicaran a todos los selectores escritos. */
+
+h1{
+    font-size: 3.8rem;
+}
+
+h2{
+    font-size: 2.4rem;
+}
+
+h3{
+    font-size: 1.8rem;
+}
+
+h1, h2, h3{
+    text-align: center;
+}
+
+
+.titulo {
+    text-align: center;
+    font-size: 3.8rem;
+}
+
+h1.titulo span {
+    /* font-size: 2rem; */
+    color: red;
+}
+
+.titulo span {
+    font-size: 2rem;
+    color: blue;
+}
+
+span {
+    color: green ;
+}
+
+.contenedor {
+    max-width:120rem ;
+    margin: 0 auto;
+    /* display: flex; */
+    /* flex-direction: row;
+    /* flex-wrap: wrap; */
+    /* justify-content: center; */
+    /* bottom: 0; */
+    /* right: 0; */
+    /* top: 50%; */
+    /* left: 50%; */
+    /* align-items: center; */
+  
+    padding: 2rem; 
+}
+
+.sombra{
+    -webkit-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+    -moz-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+     box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+
+    background-color: var(--blanco);
+    border-radius: 1rem;
+    /* margin-top: 2rem; */
+}
+
+
+
+
+/* Utility class */
+.nav-bg {
+    background-color: var(--secundario);
+    padding: 2rem;
+    
+    
+}
+
+.navegacion-principal{
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--oscuro);
+   
+    
+    justify-content: space-between;
+    flex-direction: column;
+
+    
+    
+}
+/* Los estandar de MQ vienen siendo : 480px para celulares, 760px para tablets y 1024px para desktop.
+ Sin embargo, esto no es una regla, cada proyecto puede tener sus propios estandares de MQ dependiendo del diseño y la audiencia a la 
+ que se dirige el proyecto. Es importante tener en cuenta que los MQ deben ser utilizados para adaptar el diseño a diferentes tamaños de pantalla y no para ocultar o mostrar contenido de manera innecesaria. */
+@media (min-width: 768px) {
+    .navegacion-principal {
+        
+        flex-direction: row;
+    }
+}
+.navegacion-principal a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 2rem;
+    font-weight: 400;
+    padding: 1rem;
+    
+    
+}
+
+.navegacion-principal a:hover {
+    color: var(--primario);
+    font-weight: 700;
+    background-color: var(--blanco);
+    
+    
+}
+
+body {
+    background-color: rgb(228, 233, 221);
+}
+
+@media (min-width:480px){
+    body {
+        background-color: red;
+    }
+}
+
+@media (min-width:760px){
+    body {
+        background-color: rgb(207, 221, 221);
+        background: linear-gradient(135deg, #e7e0e3 0%, #dad6df 50%, #4b0082 100%);
+        background-image: linear-gradient(to top, var(--blanco)0%, var(--primario)100%);
+
+    }
+}
+
+@media(min-width:768px){
+    .navegacion-principal{
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+}
+
+.hero {
+    background-image: url('https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+    background-size: cover;
+
+    height: 410px;
+    /* padding: 2rem; */
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.contenido-hero {
+    background-color: rgba(0, 0, 0, 0.5);
+    background-color: rgb(0, 0, 0, 0.7);
+    color: var(--blanco);
+    /* padding: 2rem; */
+    /* text-align: center; */
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    /* flex-wrap: wrap; */
+    justify-content: center;
+    /* bottom: 0; */
+    /* right: 0; */
+    /* top: 50%; */
+    /* left: 50%; */
+    align-items: center;
+
+}
+
+.contenido-hero h2 {
+    /* font-size: 3.8rem;
+    margin-bottom: 1rem; */
+    color: var(--blanco);
+}
+.contenido-hero p {
+    /* font-size: 1.8rem; */
+    color: var(--blanco);
+    text-align: center;
+    max-width: 60rem;
+}
+
+.ubicacion {
+    /* background-color: var(--oscuro); */
+    color: var(--blanco);
+    /* padding: 2rem; */
+    text-align: center;
+    display: flex;
+    align-items: baseline;
+}
+.contenido-hero .contacto {
+    background-color: green;
+    bottom: auto;
+    border-radius: 0.5rem;
+    color: var(--blanco);
+    padding: 1rem 2rem;
+    text-decoration: none;
+    font-size: 1.8rem;
+    
+}
+
+
+.contenido-hero .contacto a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 1.8rem;
+}
+
+
+@media (min-width: 768px) {
+    .contenido-hero .contacto {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 2rem;
+    }
+}
+
+
+
+
+
+.servicios{
+    display: grid;
+    /* grid-template-columns: 300px 300px;
+    grid-template-rows: 300px 800px; */
+    /* grid-template-columns: 33.3% ,33.3%, 33.3%; */
+    /* grid-template-columns: 1fr, 1fr, 1fr; */
+    /* grid-template-columns: repeat(3,1fr); */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    /* gap: 20px; */
+    padding: 20px;
+    column-gap: 2rem;  
+}
+
+
+@media (max-width: 760px){
+    .servicios{
+        grid-template-columns: 1fr; 
+    }
+    
+    
+}
+
+.servicios{
+    background: #eee;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.servicio h3{
+    color: var(--secundario);
+    font-weight: 400;
+    margin-bottom: 1rem;
+}
+
+.servicio p{
+    margin-top: 2rem;
+    line-height: 2;
+    text-align: center;
+}
+.servicio{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    /* text-align: center; */
+}
+
+.icons{
+    background-color: var(--primario);
+    width: 12rem;
+    height: 12rem;
+    border-radius: 50%;
+
+    /* display: grid;
+    grid-template-rows: 1cap; */
+    /* grid-template-rows: repeat(auto-fit, minmax(100px, 1fr)); */
+    
+    display: flex;
+
+    
+    justify-content: space-evenly ;
+    align-items: center;
+    gap: 1rem;
+    margin: 0 auto 2rem auto;
+}
+
+
+
+
+.contacto{
+    margin: 5rem auto;
+}
+
+.formulario{
+    background-color: var(--gris);
+    width: min(60rem, 90%);
+    margin: 0 auto;
+    padding: 3rem;
+    border-radius: 1rem;
+    margin-bottom: 2rem;
+}
+
+.formulario fieldset{
+    border: none;
+}
+
+.formulario legend{
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--primario);
+}
+.campos label{
+    color: var(--blanco);
+    font-weight: bold;
+    margin-bottom: 1rem;
+    display: block;  
+}
+
+.campos{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 1rem;
+}
+
+.campo{
+    display: flex;
+    flex-direction: column;
+}
+
+.email,
+.mensaje,
+.enviar{
+    grid-column: 1 / 3;
+}
+
+.campo input,
+.campo textarea{
+    width: 100%;
+    padding: 1rem;
+    border: none;
+    border-radius: .5rem;
+}
+
+.enviar{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.enviar input{
+    background-color: var(--primario);
+    color: var(--blanco);
+    border: none;
+    padding: 1rem 3rem;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+
+@media (max-width: 768px){
+
+    .campos{
+        grid-template-columns: 1fr;
+    }
+
+    .email,
+    .mensaje,
+    .enviar{
+        grid-column: auto;
+        
+    }
+
+    .enviar input{
+        width: 100%;
+    }
+}
+
+footer{
+    margin-bottom: auto;
+    text-align: center;
+}
